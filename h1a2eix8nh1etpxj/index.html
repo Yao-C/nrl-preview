@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>NRL – kortversjon</title>
+<meta name="claude:search" content="Forhåndsvisning av et Markdown-notat om Nasjonalt register over luftfartshindre (NRL). Siden viser en tidslinje med kjerneregler, et relasjonskart over myndigheter, forskrift og Kartverkets tjenester, og et lenkekart med funn. Leses som et dokument med Mermaid-diagrammer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#1a1a19,#ecece8);--mute:light-dark(#5c5c58,#a9a9a3);--line:light-dark(#d8d8d4,#3a3a37);--plane:light-dark(#f3f3f1,#242422)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:32px 20px 80px}
+h1{font-size:44px;line-height:1.05;font-weight:500;margin:0 0 8px}
+h2{font-size:28px;line-height:1.15;font-weight:500;margin:56px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:20px;margin:32px 0 8px;font-weight:600}
+p,li{max-width:72ch}
+a{color:inherit}
+em{color:var(--mute)}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--plane);font-weight:600}
+sub{font-size:13px;color:var(--mute);vertical-align:baseline;display:block;margin-top:4px}
+blockquote{margin:16px 0;padding:8px 16px;border-left:3px solid var(--line);color:var(--mute)}
+.mermaid{overflow-x:auto;margin:20px 0;padding:16px;background:#ffffff;border:1px solid var(--line);border-radius:4px}
+.mermaid svg{display:block;margin:0 auto;height:auto}
+.wait{color:var(--mute)}
+@media(max-width:600px){h1{font-size:32px}table{font-size:13px}}
+</style>
+</head>
+<body>
+<main id="doc"><p class="wait">Laster dokumentet …</p></main>
+<script id="src" type="text/markdown"># NRL – kortversjon
+
+*Nasjonalt register over luftfartshindre. Sist redigert 20.12.2026.*
+
+## Innhold
+
+1. [Tidslinje og kjerneregler](#1-tidslinje-og-kjerneregler)
+2. [Relasjonskart: hvem gjør hva rundt NRL](#2-relasjonskart-hvem-gjør-hva-rundt-nrl)
+3. [Lenkekart for NRL-temasiden](#3-lenkekart-for-nrl-temasiden)
+   - [3.1 Funn i lenkekartet](#31-funn-i-lenkekartet)
+
+## 1. Tidslinje og kjerneregler
+
+<table>
+<thead><tr><th>Periode</th><th>Dato</th><th>Hva skjedde</th><th>Kjerneregel fra denne datoen</th></tr></thead>
+<tbody>
+<tr><td rowspan="2" valign="top">🟪 <b>Før 2014</b><br/>to forskrifter</td><td><b>ca. 2000</b></td><td>NRL etableres<sup>1</sup>. Kartverket befarer og kartlegger hindre selv.</td><td></td></tr>
+<tr><td><b>2002–2003</b></td><td>BSL E 2-2 om merking (2002) og BSL E 2-1 om rapportering og registrering (2003)</td><td></td></tr>
+<tr><td rowspan="2" valign="top">🟦 <b>2014–2022</b><br/>én felles forskrift</td><td><b>01.09.2014</b></td><td>FOR-2014-07-15-980 trer i kraft og erstatter begge</td><td>① ≥ 15 m over terreng er hinder (30 m i tettbygd strøk)<br/>② rapporter senest 30 dager før<br/>③ Kartverket fører NRL, ≥ 40 m i kopi til Luftfartstilsynet</td></tr>
+<tr><td><b>2020–2022</b></td><td>Endringsforskrift FOR-2020-2068 vedtas, justert av FOR-2022-573</td><td></td></tr>
+<tr><td rowspan="8" valign="top">🟨 <b>2023–2025</b><br/>utvidelse og digitalisering</td><td><b>01.01.2023</b></td><td>Den store endringen trer i kraft</td><td>④ alle strømførende luftspenn, taubaner og endemaster – uansett høyde<br/>⑤ nøyaktighet bedre enn 5 m<br/>⑥ innlogging med ID-porten</td></tr>
+<tr><td><b>10.2023</b></td><td>API-pilot med Elbits</td><td></td></tr>
+<tr><td><b>01.01.2024</b></td><td>FOR-2023-2158 trer i kraft</td><td>⑥ Altinn-rettighet kreves<br/>⑦ eierskifte skal meldes</td></tr>
+<tr><td><b>01.07.2024</b></td><td>Første overgangsfrist</td><td>⑧a regional- og transmisjonsnett</td></tr>
+<tr><td><b>10.2024</b></td><td>📰 NRL-API med Maskinporten åpnes for anleggseiere</td><td></td></tr>
+<tr><td><b>01.01.2025</b></td><td>Andre overgangsfrist</td><td>⑧b taubaner</td></tr>
+<tr><td><b>03.2025</b></td><td>Rapport om maskinell oppdatering av NRL</td><td></td></tr>
+<tr><td><b>01.07.2025</b></td><td>Siste overgangsfrist</td><td>⑧c øvrige luftspenn</td></tr>
+<tr><td rowspan="5" valign="top">🟩 <b>2026</b><br/>strammere tilgang</td><td><b>01.01.2026</b></td><td>FOR-2025-2504 omstrukturerer forskriften</td><td></td></tr>
+<tr><td><b>03.2026</b></td><td>📰 BKK har rapportert over 329 000 hindre</td><td></td></tr>
+<tr><td><b>06.2026</b></td><td>nrl-distribusjon åpner for søknad om tilgang</td><td></td></tr>
+<tr><td><b>01.07.2026</b></td><td>📰 Åpen nedlasting, WMS og Norgeskart-laget stenges. FOR-2026-1255 trer i kraft.</td><td>⑨ data utleveres bare etter godkjent søknad</td></tr>
+<tr><td><b>09.2026</b></td><td>📰 Registrering av løypestrenger starter (Aurland)</td><td></td></tr>
+</tbody>
+</table>
+
+<sup>1</sup> «NRL har en 25 år lang historie» – Kartverket, [Sånn kan anleggseiere bruke NRL-API](https://www.kartverket.no/om-kartverket/nyheter/geodataarbeid/2024/oktober2/nrl_api_for_annleggseiere), 18.10.2024.
+
+## 2. Relasjonskart: hvem gjør hva rundt NRL
+
+Diagrammet har fire lag, ovenfra og ned:
+
+1. **Regelverk.** Luftfartstilsynet fastsetter forskriften.
+2. **Virksomheter og personer.** Forskriften pålegger anleggseier å rapportere. Luftfarten bruker dataene.
+3. **Innlogging og rettigheter.** Ingen kommer direkte inn i Kartverkets tjenester. Alle går via Digdirs tre fellesløsninger: ID-porten (innlogging), Altinn (rettigheter på vegne av en virksomhet) og Maskinporten (tilgang for API).
+4. **Kartverket.** Forskriften pålegger Kartverket å føre registeret. NRL-tjenestene tar imot og leverer data. Geonorge har standarden og metadataene.
+
+Logoene og fargene er hentet fra hver organisasjons nettsted:
+
+| Kjennetegn | Hvem |
+|---|---|
+| egen logo | **Luftfartstilsynet**, **Lovdata** og **Digdir** (ID-porten, Altinn, Maskinporten) |
+| rød ramme, dokumentform | **forskriften** |
+| grønn | **Kartverket** og NRL-tjenestene |
+| oransje ramme | **Geonorge**, som driftes av Kartverket |
+| grå ramme, avrundet | **virksomheter og personer** |
+
+```mermaid
+---
+config:
+  layout: dagre
+  flowchart:
+    curve: step
+    wrappingWidth: 330
+    nodeSpacing: 25
+    rankSpacing: 50
+---
+flowchart TB
+    subgraph L1["Lag 1 · Regelverk"]
+        direction LR
+        LT@{ img: "data:image/svg+xml;base64,PHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MDAgMTQ4Ij48ZGVmcz48c3R5bGU+LmNscy0xe2ZpbGw6IzAwYTFlMDt9LmNscy0ye2ZpbGw6IzlhZGZmMzt9LmNscy0ze2ZpbGw6IzAwMDAwMDt9LmNscy00e2ZpbGw6IzAzNDc3Zjt9PC9zdHlsZT48L2RlZnM+PHRpdGxlPkFydGJvYXJkIDc8L3RpdGxlPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTE1MC44MiwyNS4wN2MtMjIuMjIsOC43NC00My4xNiwxOC40Ni02OC4zNCw0My4yOWExLjkxLDEuOTEsMCwwLDEtMS4zMS41MUM0MS40LDY5LjQ3LDMuNDUsNzQuNDcsMSw4NS4zMS0xLDk0LjY4LDIzLDEwMS40NywyOS41NywxMDMuMTNjLS41OC0xLjI3LTEuMTItMi41Ny0xLjY0LTMuODhDMjIuNjksOTcuNjIsNi4yOSw5Miw4LjQyLDg2LjgzYzIuMzQtNS43NywyMi40LTYuMzQsMzAuOS02LjI4aDBjMS4wNywwLDIuMTIsMCwzLjE3LjA2aC4yNmMuNjYsMCwxLjI2LDAsMS44LDAsNDMsLjEsODMuNjIsMTYuMTYsMTEwLjc0LDMzLjcyYTcyLjI1LDcyLjI1LDAsMCwwLTQuNDktODkuMzFaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTM3LjgyLDE0LjE4QTczLjY3LDczLjY3LDAsMCwwLDExMi42OCwzLDc0LjU0LDc0LjU0LDAsMCwwLDk4LjMxLDFjLTM0LTEuMzMtNjUuMzgsMjAuOTMtNzMuNjQsNTQuNTYtLjM4LDEuNTgtLjcxLDMuMTQtMSw0LjcxYS41Ny41NywwLDAsMCwuMTMtLjA4QzU1LjYsMzUuNDEsMTAxLjMyLDE5LDEzNy44MiwxNC4xOFoiLz48cGF0aCBjbGFzcz0iY2xzLTQiIGQ9Ik03MC43MSwxMDAuMjRoMGExLjIsMS4yLDAsMCwwLTEsLjU2LDE5NS43OSwxOTUuNzksMCwwLDAtMTcuOTEsMzAuODFBNjkuMzIsNjkuMzIsMCwwLDAsODMsMTQ1Ljc4YzIzLjMyLDQuMyw0MS4wNy0yLjQ3LDU1LjM4LTEyLjA3LTE4LjY2LTE0LjExLTM2LjQxLTI0LjQ5LTY3LjI4LTMzLjQyQTEuMSwxLjEsMCwwLDAsNzAuNzEsMTAwLjI0WiIvPjxwYXRoIGNsYXNzPSJjbHMtMyIgZD0iTTI5NC4xNCw2Mi42OWwuMDYsMzEuMTdoLTcuMzlsLS4wNi0zMS4xN2gtNC4yVjU3Ljc3aDQuMlY1Mi4xMmMwLTUuMywzLjE2LTEwLjI0LDEwLTEwLjI1aDQuNjR2NS41OGgtMy4yNmMtMi43NSwwLTQuMDYsMS42LTQuMDUsNC4yOXY2aDcuMzJ2NC45M1oiLz48cGF0aCBjbGFzcz0iY2xzLTMiIGQ9Ik0zNDMuNzksNjIuNTlsLjA2LDMxLjE3aC03LjRsLS4wNi0zMS4xN2gtNC4yVjU3LjY4aDQuMlY1MmMwLTUuMywzLjE4LTEwLjIzLDEwLjA2LTEwLjI1aDQuNjR2NS41OGgtMy4yNWMtMi43NiwwLTQuMDYsMS42MS00LjA2LDQuMjl2Nmg3LjMydjQuOTRaIi8+PHBhdGggY2xhc3M9ImNscy0zIiBkPSJNNDAxLjk0LDc5LjExbDAsMTQuNTRoLTcuNGwwLTE0LjU0VjY3LjhjMC01LjI5LDMuMTctMTAuMjIsMTAuMDYtMTAuMjNoNC42NHY1LjYzSDQwNmMtMi43NiwwLTQuMDYsMS42LTQuMDUsNC4yOFY3OS4xMVoiLz48cGF0aCBjbGFzcz0iY2xzLTMiIGQ9Ik0zNjksOTQuMTFjLTQuNTcsMC03LjYyLTEuMjYtOS44Ny0zLjVhMTEuMjUsMTEuMjUsMCwwLDEtMi45Mi03Ljg5YzAtNi4xNSw0LjI2LTEwLjU5LDEyLjY3LTEwLjYxbDkuNzEsMFY2OS40OGMwLTQuNjQtMi4zMy02Ljg4LTguMDYtNi44Ny00LjA2LDAtNiwxLTgsMy41N2wtNC44OC00LjU2YzMuNDctNCw3LjEtNS4zMSwxMy4xOS01LjMyLDEwLjA4LDAsMTUuMTYsNC4yNSwxNS4xNywxMi41OWwwLDI0YTE1My41NSwxNTMuNTUsMCwwLDEtMTcsMS4yM205LjYyLTYuNzNWNzcuMjRIMzcwYy00LjM0LDAtNi41OSwyLTYuNTgsNS4zczIuMiw1LjIyLDYuNzYsNS4yMSw4LjQ3LS4zOSw4LjQ3LS4zOSIvPjxwYXRoIGNsYXNzPSJjbHMtMyIgZD0iTTQ1My43Niw5NGMtNiwwLTExLjEtMS0xNS40Ni01LjI2bDQuODUtNC44NmMzLDMsNywzLjgyLDEwLjYsMy44MSw0LjQ5LDAsOC0xLjYxLDgtNS4wOSwwLTIuNDYtMS4zNy00LjA3LTQuOTItNC4zNEw0NTEsNzcuNzVjLTYuODgtLjU4LTEwLjg3LTMuNjgtMTAuODktMTAuMTMsMC03LjE4LDYuMTQtMTEuMjYsMTMuODMtMTEuMjcsNS41MSwwLDEwLjIyLDEuMTQsMTMuNjQsNC4xMWwtNC42NCw0LjcyYy0yLjMyLTItNS41Ny0yLjY2LTkuMDYtMi42Ni00LjQyLDAtNi42NiwyLTYuNjYsNC43MiwwLDIuMTgsMS4xNiwzLjg0LDUuMDgsNC4xOGw1LjguNTJjNi45LjU1LDEwLjk1LDMuODEsMTEsMTAuMzNDNDY5LDkwLDQ2Mi41Miw5NCw0NTMuNzYsOTQiLz48cmVjdCBjbGFzcz0iY2xzLTMiIHg9IjUwMS42MSIgeT0iNTcuMzIiIHdpZHRoPSI3LjQiIGhlaWdodD0iMzYuMTIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0wLjE1IDAuOTgpIHJvdGF0ZSgtMC4xMSkiLz48cGF0aCBjbGFzcz0iY2xzLTMiIGQ9Ik01MjkuMzIsOTMuNGMtNywwLTEwLjA5LTQuNjktMTAuMS0xMC4xM2wtLjA4LTQxLjQ3aDcuMzlsLjA4LDQxLjc1YzAsMi44MywxLDQuMjksNCw0LjI4aDEuNDN2NS41N1oiLz48cGF0aCBjbGFzcz0iY2xzLTMiIGQ9Ik0yMjQuOTIsOTRjLTcsMC0xMC4xLTQuNjktMTAuMTEtMTAuMTNsLS4wOC00MS40N2g3LjRsLjA4LDQxLjc1YzAsMi44MywxLDQuMjksNCw0LjI4bDE0LjU1LDBWOTRaIi8+PHBhdGggY2xhc3M9ImNscy0zIiBkPSJNNTUyLjYsOTMuNzljLTYsMC0xMS4xLTEtMTUuNDUtNS4yNkw1NDIsODMuNjZjMywzLDcsMy44MywxMC41OCwzLjgyLDQuNSwwLDguMDYtMS42MSw4LTUuMDksMC0yLjQ2LTEuNC00LjA3LTUtNC4zNWwtNS44Ny0uNDhjLTYuODgtLjU4LTEwLjg4LTMuNjgtMTAuODktMTAuMTMsMC03LjE4LDYuMTMtMTEuMjYsMTMuODMtMTEuMjcsNS41LDAsMTAuMjEsMS4xNCwxMy42Myw0LjExTDU2MS43NSw2NWMtMi4zMy0yLTUuNTktMi42Ny05LjA3LTIuNjYtNC40MiwwLTYuNjYsMi02LjY1LDQuNzIsMCwyLjE4LDEuMTYsMy44Myw1LjA4LDQuMThsNS44LjUyYzYuODcuNTUsMTEsMy44MSwxMSwxMC4zMywwLDcuNjgtNi41MSwxMS42OS0xNS4yNywxMS43MSIvPjxwYXRoIGNsYXNzPSJjbHMtMyIgZD0iTTY1MS4yLDc2LjkzYzAsNi4zLDMuMzUsMTAuMjgsOS4zNiwxMC4yNyw0LjE1LDAsNi4zMS0xLjE4LDguOTMtMy43OWw0LjcxLDQuNDFjLTMuNzYsMy43OC03LjMxLDUuNzUtMTMuNzcsNS43Ni05LjIsMC0xNi41My00LjgzLTE2LjU1LTE4LjgyQzY0My44NSw2Mi44Nyw2NTAsNTYsNjU5LjQzLDU2YzkuODUsMCwxNS41OCw3LjIyLDE1LjYsMTcuNjZ2My4yN1ptMTUuNS0xMC4xOWE3LjU5LDcuNTksMCwwLDAtNy4yNi00LjYyLDcuNyw3LjcsMCwwLDAtNy4zMyw0LjY1LDExLjg4LDExLjg4LDAsMCwwLS45Miw1bDE2LjUzLDBhMTEuNTQsMTEuNTQsMCwwLDAtMS01Ii8+PHBhdGggY2xhc3M9ImNscy0zIiBkPSJNMzIzLjg4LDg4LjIyYy0zLDAtNC0xLjQ1LTQtNC4yOGwwLTIxLjMsNy4xMiwwVjU3LjY5aC03LjEybDAtOS43MS03LjQsMCwwLDkuN2gtNC4xOXY0Ljk0aDQuMTlsMCwyMWMwLDUuNDQsMy4wNywxMC4xNSwxMC4xLDEwLjEzaDQuNTZWODguMjJaIi8+PHBhdGggY2xhc3M9ImNscy0zIiBkPSJNNDI5LjkzLDg4Yy0zLDAtNC0xLjQ1LTQtNC4yOGwwLTIxLjMxSDQzM1Y1Ny40OGgtNy4xM2wwLTkuN2gtNy40bDAsOS43MWgtNC4xN3Y0LjkzaDQuMTdsMCwyMWMwLDUuNDQsMy4wNywxMC4xNSwxMC4xLDEwLjE0aDQuNTdWODhaIi8+PHBhdGggY2xhc3M9ImNscy0zIiBkPSJNNDg5LjcsODcuOWMtMywwLTQtMS40NS00LTQuMjhsMC0yMS4zMWg3LjE0VjU3LjM2bC03LjE0LDAsMC05LjcxLTcuMzgsMHY5LjdoLTQuMTh2NC45NGg0LjE4bC4wNSwyMWMwLDUuNDQsMy4wNiwxMC4xNCwxMC4wOCwxMC4xM0g0OTNWODcuODlaIi8+PHBhdGggY2xhc3M9ImNscy0zIiBkPSJNNjk1LjcxLDg3LjVjLTMsMC00LTEuNDUtNC00LjI4bDAtMjEuNjcsNy4xMiwwVjU3bC03LjEyLDAsMC05LjcxLTcuMzksMCwwLDkuN0g2ODAuMXY0LjU3aDQuMTdMNjg0LjMzLDgzYzAsNS40MywzLjA2LDEwLjE0LDEwLjA5LDEwLjEzSDY5OVY4Ny40OVoiLz48cGF0aCBjbGFzcz0iY2xzLTMiIGQ9Ik0yNjAuODQsOTQuMzFjLTEyLjQ2LDAtMTUtNy42MS0xNS0xMi43MWwwLTIzLjc1LDcuNzUsMHMtLjA1LDE4LjgyLDAsMjIsLjYyLDguNSw3LjMyLDguNDksNy4yOS01LjMyLDcuMjgtOC41Mi0uMTItMjItLjEyLTIyaDcuNzVsMCwyMy43NWMwLDUuMTEtMi40OCwxMi43NS0xNC45NCwxMi43NyIvPjxwYXRoIGNsYXNzPSJjbHMtMyIgZD0iTTYyMy43Nyw1NmMxMi40NiwwLDE1LDcuNjIsMTUsMTIuNzNsMCwyNC40NUg2MzEuMWwwLTIyLjcxYzAtMy4yLS41Ny04LjUxLTcuMjgtOC41cy03LjI1LDUuMzMtNy4yNCw4LjUybDAsMjIuNzItNy43MSwwLDAtMjQuNDVjMC01LjExLDIuNDktMTIuNzcsMTQuOTUtMTIuNzkiLz48cGF0aCBjbGFzcz0iY2xzLTMiIGQ9Ik01ODguMiw5OS4xNWExMS41NSwxMS41NSwwLDAsMS0yLjY0LDQuNSwxMC4wNiwxMC4wNiwwLDAsMS03LjQsMi42NGgtMi45MlY5OS43NGgxLjg2YzMuMDYsMCw0LjEyLS45Myw1LjE5LTMuODZsMS42Mi00LjMzTDU3MS4yMiw1Ny4xNmg3LjY5bDguNjgsMjUuNDIsOC4zNC0yNS40NSw3Ljc3LDBaIi8+PHBhdGggY2xhc3M9ImNscy0zIiBkPSJNNTA5LjU5LDQ1Ljc1YTQuMzQsNC4zNCwwLDEsMC00LjM0LDQuMzYsNC4zNCw0LjM0LDAsMCwwLDQuMzQtNC4zNiIvPjwvc3ZnPg==", label: "myndighet · fastsetter forskriften", pos: "b", w: 150, h: 32, constraint: "on" }
+        FOR@{ shape: doc, label: "<b>Luftfartshinderforskriften</b><br/>[Forskrift · BSL E 2-1 · FOR-2014-07-15-980]" }
+        LOV@{ img: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDU5IiBoZWlnaHQ9IjcyIiB2aWV3Qm94PSIwIDAgNDU5IDcyIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8ZyBjbGlwLXBhdGg9InVybCgjY2xpcDApIj4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMjAgMEgxMzAuODE2VjM4LjM1NjlIMTUzLjY2NlY0OEgxMjBWMFpNMTg0LjYxMyAzOC4yOTQ3QzE4Ni42MDkgMzguMjk0NyAxODguNCAzNy45MDcgMTg5Ljk4OCAzNy4xMzE0QzE5MS41NzYgMzYuMzU1OSAxOTIuOTIxIDM1LjMwODkgMTk0LjAzNSAzMy45OTA1QzE5NS4xNDggMzIuNjcyMSAxOTUuOTk3IDMxLjE0MzIgMTk2LjU4NyAyOS40MDkzQzE5Ny4xNzcgMjcuNjc1NSAxOTcuNDc1IDI1LjgzMDggMTk3LjQ3NSAyMy44Njk4QzE5Ny40NzUgMjEuOTA4OCAxOTcuMTc3IDIwLjA2NDIgMTk2LjU4NyAxOC4zMzAzQzE5NS45OTcgMTYuNTk2NCAxOTUuMTQ4IDE1LjA4NDEgMTk0LjAzNSAxMy43ODIzQzE5Mi45MjEgMTIuNDg2MSAxOTEuNTc2IDExLjQ1NTcgMTg5Ljk4OCAxMC43MDc5QzE4OC4zOTUgOS45NTQ1MyAxODYuNjA5IDkuNTc3ODQgMTg0LjYxMyA5LjU3Nzg0QzE4Mi42MTIgOS41Nzc4NCAxODAuODE0IDkuOTU0NTMgMTc5LjE5OSAxMC43MDc5QzE3Ny41ODkgMTEuNDU1NyAxNzYuMjI3IDEyLjQ4NjEgMTc1LjExOSAxMy43ODIzQzE3NC4wMDYgMTUuMDc4NiAxNzMuMTU2IDE2LjU5NjQgMTcyLjU2NyAxOC4zMzAzQzE3MS45NzcgMjAuMDY0MiAxNzEuNjc5IDIxLjkwODggMTcxLjY3OSAyMy44Njk4QzE3MS42NzkgMjUuODMwOCAxNzEuOTc3IDI3LjY3NTUgMTcyLjU2NyAyOS40MDkzQzE3My4xNTYgMzEuMTQzMiAxNzQuMDA2IDMyLjY3MjEgMTc1LjExOSAzMy45OTA1QzE3Ni4yMjcgMzUuMzE0NSAxNzcuNTg5IDM2LjM2MTUgMTc5LjE5OSAzNy4xMzE0QzE4MC44MTQgMzcuOTA3IDE4Mi42MTIgMzguMjk0NyAxODQuNjEzIDM4LjI5NDdaTTE4NC42MTMgNDhDMTgxLjI1NSA0OCAxNzguMTM1IDQ3LjM4NTEgMTc1LjI1NyA0Ni4xNTUzQzE3Mi4zNzQgNDQuOTI1NiAxNjkuODgyIDQzLjI0MTYgMTY3Ljc3IDQxLjA5NzhDMTY1LjY1OSAzOC45NTQgMTY0LjAwNSAzNi40MTY5IDE2Mi44MDMgMzMuNDY5OEMxNjEuNjAxIDMwLjUyODMgMTYxIDI3LjM3NjMgMTYxIDI0LjAwMjhDMTYxIDIwLjU4NDkgMTYxLjYwMSAxNy40MTYzIDE2Mi44MDMgMTQuNTAyNUMxNjQuMDA1IDExLjU4MzIgMTY1LjY1OSA5LjA1MTU5IDE2Ny43NyA2LjkxMzMzQzE2OS44NzYgNC43Njk1MyAxNzIuMzc0IDMuMDc5OTggMTc1LjI1NyAxLjg1NTc0QzE3OC4xMzUgMC42MjA0MjcgMTgxLjI1NSAwIDE4NC42MTMgMEMxODcuOTcgMCAxOTEuMDg1IDAuNjIwNDI3IDE5My45NjkgMS44NTAyQzE5Ni44NDYgMy4wNzk5OCAxOTkuMzQ0IDQuNzYzOTkgMjAxLjQ1NSA2LjkwNzc5QzIwMy41NjEgOS4wNTE1OSAyMDUuMjIxIDExLjU3NzYgMjA2LjQyMyAxNC40OTY5QzIwNy42MjUgMTcuNDEwNyAyMDguMjI2IDIwLjU3OTMgMjA4LjIyNiAyMy45OTcyQzIwOC4yMjYgMjcuMzcwOCAyMDcuNjI1IDMwLjUyMjggMjA2LjQyMyAzMy40NjQzQzIwNS4yMjEgMzYuNDA1OCAyMDMuNTYxIDM4Ljk0ODQgMjAxLjQ1NSA0MS4wOTIyQzE5OS4zNDkgNDMuMjM2IDE5Ni44NTIgNDQuOTIgMTkzLjk2OSA0Ni4xNDk4QzE5MS4wODUgNDcuMzg1MSAxODcuOTcgNDggMTg0LjYxMyA0OFpNMjI3Ljk1OSAwSDIxNkwyMzMuNTQ3IDQ4SDI0NC45MzFMMjYyLjQ3NyAwSDI1MS4wMjNMMjM5LjYzMyAzNS4wNTExTDIyNy45NTkgMFpNMjkwLjQwNCAzOC4zNjE1QzI5NS4xOCAzOC4zNjE1IDI5OC44NTMgMzcuMTAyIDMwMS40MzUgMzQuNTgzMUMzMDQuMDE4IDMyLjA2NDEgMzA1LjMwNiAyOC41OTQ3IDMwNS4zMDYgMjQuMTgwOEMzMDUuMzA2IDIxLjk3NjcgMzA1LjAwNCAxOS45NzA4IDMwNC40MDcgMTguMTc0OUMzMDMuODA5IDE2LjM3MzIgMzAyLjkwNCAxNC44Mzk3IDMwMS42ODUgMTMuNTY4NUMzMDAuNDcyIDEyLjI5NzQgMjk4LjkyOCAxMS4zMTIgMjk3LjA2NiAxMC42MTgxQzI5NS4yMDMgOS45MjQyIDI5Mi45OCA5LjU3NDM0IDI5MC40MDQgOS41NzQzNEgyODMuODE3VjM4LjM2MTVIMjkwLjQwNFpNMjczIDBIMjkxLjA0OEMyOTQuNzI3IDAgMjk4LjEyMiAwLjQ4Mzk2NSAzMDEuMjUgMS40NDAyM0MzMDQuMzc4IDIuMzk2NSAzMDcuMDc2IDMuODY1ODkgMzA5LjM0NSA1LjgzMDlDMzExLjYxNCA3Ljc5NTkyIDMxMy4zNzggMTAuMzE0OSAzMTQuNjQzIDEzLjM4NzhDMzE1LjkwOCAxNi40NTQ4IDMxNi41NDcgMjAuMDc1OCAzMTYuNTQ3IDI0LjI1NjZDMzE2LjU0NyAyOC4yMzkxIDMxNS45MDMgMzEuNzAyNiAzMTQuNjE0IDM0LjY1MzFDMzEzLjMyNiAzNy42MDM1IDMxMS41NDQgNDAuMDc1OCAzMDkuMjc1IDQyLjA2NDFDMzA3LjAwNiA0NC4wNTgzIDMwNC4zMDggNDUuNTQ1MiAzMDEuMTg2IDQ2LjUyNDhDMjk4LjA1OCA0Ny41MTAyIDI5NC42NTEgNDggMjkwLjk3OCA0OEgyNzNWMFpNMzQ1LjQwNyAxMC40MzYxTDM1MS4yMDkgMjguNTY4SDMzOS40NkwzNDUuNDA3IDEwLjQzNjFaTTM1MS43ODQgMEgzMzkuODI1TDMyMiA0OEgzMzMuMzE1TDMzNi45NjQgMzYuOTkyNkgzNTMuNzk3TDM1Ny40NDcgNDhIMzY5LjI2MUwzNTEuNzg0IDBaTTM4NS40NjkgOS41NzMxOEgzNzBWMEg0MTEuNzU0VjkuNTczMThIMzk2LjM1NVY0OEgzODUuNDY5VjkuNTczMThaTTQ0MS4yMjEgMjguNTY4TDQzNS40MTkgMTAuNDM2MUw0MjkuNDc3IDI4LjU2OEg0NDEuMjIxWk00MTIgNDhMNDI5LjgzNyAwSDQ0MS43OTZMNDU5LjI2MSA0OEg0NDcuNDQ3TDQ0My43OTcgMzYuOTkyNkg0MjYuOTY1TDQyMy4zMTUgNDhINDEyWiIgZmlsbD0iIzE0MTQxNCIvPgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTI0IDBIMFY0OEgyNFY3Mkg3MlY0OEgyNFYwWk03MiAwSDQ4VjI0SDcyVjBaIiBmaWxsPSIjREIxNDJDIi8+CjwvZz4KPGRlZnM+CjxjbGlwUGF0aCBpZD0iY2xpcDAiPgo8cmVjdCB3aWR0aD0iNDU5IiBoZWlnaHQ9IjcyIiBmaWxsPSJ3aGl0ZSIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgo=", label: "publiserer teksten", pos: "b", w: 115, h: 18, constraint: "on" }
+        LT -->|"fastsetter"| FOR
+        FOR -.- LOV
+    end
+
+    subgraph L2["Lag 2 · Aktører"]
+        EIER(["<b>Anleggseier / hindereier</b><br/>må rapportere hindre"])
+        BRUK(["<b>Luftfarten og godkjente brukere</b><br/>henter data"])
+    end
+
+    subgraph L3["Lag 3 · Innlogging"]
+        DIG@{ img: "data:image/svg+xml;base64,PHN2ZyBpZD0ibG9nb2VyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDEuNjEgMjYuNSI+PGRlZnM+PHN0eWxlPi5jbHMtMXtmaWxsOiMxZTJiM2M7fS5jbHMtMntmaWxsOiNjMjEzMmM7fTwvc3R5bGU+PC9kZWZzPjx0aXRsZT5kaWdkaXI8L3RpdGxlPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTM1LjI4LDMuODJhLjExLjExLDAsMCwxLC4xMi0uMTJoNi40YTcuMDcsNy4wNywwLDAsMSw1Ljc3LDIuNDcsMTAsMTAsMCwwLDEsMiw2LjUyLDkuMzcsOS4zNywwLDAsMS0yLDYuMzVBNy4yNSw3LjI1LDAsMCwxLDQxLjgsMjEuM0gzNS40YS4xMS4xMSwwLDAsMS0uMTItLjEyWm02LjU4LDJIMzcuNzhjLS4wOCwwLS4xMiwwLS4xMi4xM3YxMy4xYS4xMS4xMSwwLDAsMCwuMTIuMTJoNC4wOGE0LjgzLDQuODMsMCwwLDAsMy45My0xLjY3LDcuMzYsNy4zNiwwLDAsMCwxLjM5LTQuODIsOC4wNSw4LjA1LDAsMCwwLTEuNDItNUE0LjY0LDQuNjQsMCwwLDAsNDEuODYsNS44MloiLz48cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik01NS4zNCwzLjgyVjYuNDVjMCwuMDgsMCwuMTMtLjEzLjEzSDUyLjU4Yy0uMDgsMC0uMTIsMC0uMTItLjEzVjMuODJhLjExLjExLDAsMCwxLC4xMi0uMTJINTUuMkM1NS4yOSwzLjcsNTUuMzQsMy43NCw1NS4zNCwzLjgyWm0tLjI2LDV2MTIuNGEuMTEuMTEsMCwwLDEtLjEyLjEySDUyLjgyYS4xMS4xMSwwLDAsMS0uMTItLjEyVjguNzhhLjExLjExLDAsMCwxLC4xMi0uMTJINTVBLjExLjExLDAsMCwxLDU1LjA4LDguNzhaIi8+PHBhdGggY2xhc3M9ImNscy0xIiBkPSJNNjQsMjQuMzhhMy4zMSwzLjMxLDAsMCwwLDIuNjktMSwzLjc2LDMuNzYsMCwwLDAsLjg1LTIuNTJ2LS42N2EuMTIuMTIsMCwwLDAtLjA5LS4xMWMtLjA2LDAtLjExLDAtLjE2LjA2QTMuODQsMy44NCwwLDAsMSw2NiwyMWE1LDUsMCwwLDEtMi4yMS41MSw1LjU0LDUuNTQsMCwwLDEtNC4yNi0xLjgzLDYuNzYsNi43NiwwLDAsMS0xLjY5LTQuNzcsNi44Myw2LjgzLDAsMCwxLDEuNjEtNC43M0E1LjU2LDUuNTYsMCwwLDEsNjMuNzcsOC40YTUuMzIsNS4zMiwwLDAsMSwyLC40Miw0LjgxLDQuODEsMCwwLDEsMS42MSwxcS4xNy4xNy4yNCwwbC4yNi0xYzAtLjA4LjA3LS4xMi4xMi0uMTJoMS44OGEuMTEuMTEsMCwwLDEsLjEyLjEydjEyYTUuNDQsNS40NCwwLDAsMS0xLjYzLDQuMSw1LjY2LDUuNjYsMCwwLDEtNC4wOCwxLjU3LDcsNywwLDAsMS00LjA1LTEuMSwzLjYsMy42LDAsMCwxLTEuNzUtMi42Mi4xMS4xMSwwLDAsMSwuMTItLjEyaDIuMThzLjA5LDAsLjEyLjEyYTIuMjUsMi4yNSwwLDAsMCwxLDEuMDlBNCw0LDAsMCwwLDY0LDI0LjM4Wk02MC4yMSwxNWE0Ljg3LDQuODcsMCwwLDAsMSwzLjIxQTMuMzgsMy4zOCwwLDAsMCw2NCwxOS40MmEzLjE5LDMuMTksMCwwLDAsMi42Ny0xLjIyLDUuMTEsNS4xMSwwLDAsMCwxLTMuMjMsNS4xMSw1LjExLDAsMCwwLTEtMy4yM0EzLjE5LDMuMTksMCwwLDAsNjQsMTAuNTJhMy4zOSwzLjM5LDAsMCwwLTIuNzQsMS4yMkE0LjkyLDQuOTIsMCwwLDAsNjAuMjEsMTVaIi8+PHBhdGggY2xhc3M9ImNscy0xIiBkPSJNODQuMDcsMjEuM0g4Mi4xOXMtLjA5LDAtLjEyLS4xMmwtLjI2LTFxLS4wNy0uMjItLjI0LDBBNS45NCw1Ljk0LDAsMCwxLDc4LDIxLjU1YTUuNTIsNS41MiwwLDAsMS00LjMzLTEuODFBNi44OSw2Ljg5LDAsMCwxLDcyLDE1YTYuODcsNi44NywwLDAsMSwxLjYxLTQuNzZBNS41Niw1LjU2LDAsMCwxLDc4LDguNGE0Ljg5LDQuODksMCwwLDEsMi4xOS41MSw0Ljc2LDQuNzYsMCwwLDEsMS4zOS45MXEuMS4xLjE3LjA2YS4xMi4xMiwwLDAsMCwuMDctLjExVjMuODJjMC0uMDgsMC0uMTIuMTMtLjEyaDIuMTJhLjExLjExLDAsMCwxLC4xMi4xMlYyMS4xOEEuMTEuMTEsMCwwLDEsODQuMDcsMjEuM1pNNzQuNDMsMTVhNC44Nyw0Ljg3LDAsMCwwLDEsMy4yMSwzLjM4LDMuMzgsMCwwLDAsMi43NCwxLjIzLDMuMjIsMy4yMiwwLDAsMCwyLjY4LTEuMjJBNS4wNiw1LjA2LDAsMCwwLDgxLjgxLDE1YTUuMTYsNS4xNiwwLDAsMC0uOTQtMy4yMywzLjE3LDMuMTcsMCwwLDAtMi42Ny0xLjIyLDMuNDEsMy40MSwwLDAsMC0yLjc1LDEuMjJBNC45Miw0LjkyLDAsMCwwLDc0LjQzLDE1WiIvPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTkwLjU5LDMuODJWNi40NWMwLC4wOCwwLC4xMy0uMTMuMTNIODcuODNjLS4wOCwwLS4xMiwwLS4xMi0uMTNWMy44MmEuMTEuMTEsMCwwLDEsLjEyLS4xMmgyLjYyQzkwLjU0LDMuNyw5MC41OSwzLjc0LDkwLjU5LDMuODJabS0uMjYsNXYxMi40YS4xMS4xMSwwLDAsMS0uMTIuMTJIODguMDhhLjExLjExLDAsMCwxLS4xMi0uMTJWOC43OGEuMTEuMTEsMCwwLDEsLjEyLS4xMmgyLjE0QS4xMS4xMSwwLDAsMSw5MC4zMyw4Ljc4WiIvPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTEwMC43OSwxMC41Mkg5OS41MmEyLjk0LDIuOTQsMCwwLDAtMi40LDEuMTEsNCw0LDAsMCwwLS44OSwyLjY3djYuODdjMCwuMDgsMCwuMTItLjEzLjEySDk0YS4xMS4xMSwwLDAsMS0uMTItLjEyVjguNzhBLjExLjExLDAsMCwxLDk0LDguNjVoMS44OHMuMDksMCwuMTIuMTJsLjI2LDEuMTJxLjA3LjIyLjI3LDBhNC4zOCw0LjM4LDAsMCwxLDMtMS41M2gxLjI3YS4xMi4xMiwwLDAsMSwuMTMuMTJWMTAuNEEuMTIuMTIsMCwwLDEsMTAwLjc5LDEwLjUyWiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTEyLjY3LjFILjVBLjUuNSwwLDAsMCwwLC42VjI0LjMzYS41LjUsMCwwLDAsLjUuNUgxMi42N0ExMi4zNywxMi4zNywwLDAsMCwxMi42Ny4xbTEuMTksMjFBOC44LDguOCwwLDEsMSwyMSwxNGE4LjgsOC44LDAsMCwxLTcuMTgsNy4xOCIvPjwvc3ZnPgoK", label: "<b>ID-porten · Altinn · Maskinporten</b><br/>innlogging, rettigheter og API-tilgang", pos: "b", w: 100, h: 26, constraint: "on" }
+    end
+
+    subgraph L4["Lag 4 · Kartverket"]
+        KVL@{ img: "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4NCjxzdmcgaWQ9IkxheWVyXzMiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjE1MCIgaGVpZ2h0PSI0NiIgdmVyc2lvbj0iMS4xIiB2aWV3Qm94PSIwIDAgMTUwIDQ2Ij4NCiAgPGRlZnM+DQogICAgPHN0eWxlPg0KICAgICAgLnN0MCB7DQogICAgICBmaWxsOiAjMWE1ODlmOw0KICAgICAgfQ0KDQogICAgICAuc3QxIHsNCiAgICAgIGZpbGw6ICNmZmY7DQogICAgICB9DQoNCiAgICAgIC5zdDIgew0KICAgICAgZmlsbDogIzFhODMzYjsNCiAgICAgIH0NCiAgICA8L3N0eWxlPg0KICA8L2RlZnM+DQogIDxwb2x5Z29uIHBvaW50cz0iNDYuMTUgMTMuODQgMzkuMzcgMjIuMTUgMzkuMzcgMTMuODQgMzYuOTUgMTMuODQgMzYuOTUgMzIuMTYgMzkuMzcgMzIuMTYgMzkuMzcgMjIuNzYgNDYuMTQgMzIuMTYgNDkuMTcgMzIuMTYgNDEuOSAyMi40NCA0OS4xOSAxMy44NCA0Ni4xNSAxMy44NCIvPg0KICA8cGF0aCBkPSJNNjAuMjksMjcuNzVsLjEtNC4zNGMwLTEuMSwwLTIuMTQtLjI5LTIuOTEtLjU5LTEuMzctMS44Ny0yLjEtMy43LTIuMS0xLjk5LDAtMy44OC42LTUuNiwxLjc3bC0uMDkuMDYsMS4xNSwxLjU3LjA5LS4wOGMuODQtLjc1LDIuNjgtMS41NCw0LjA5LTEuNTQuODEsMCwxLjI0LjI3LDEuNjguNzEuMzQuMzQuNDMuNzYuNDMsMS45NnYuODFoLS44MWMtNC40MSwwLTcuMDMsMS44LTcuMDMsNC44MSwwLC45MS4zMSwzLjg5LDQuMzUsMy44OSwxLjQ2LDAsMi40OS0uNDUsMy43My0xLjY1LjI0Ljg5LjksMS41NywxLjc4LDEuODNsLjA4LjAyLDEuMTMtMS42My0uMS0uMDVjLS44OS0uNTQtMS4wNS0xLjA2LS45Ny0zLjE0aC0uMDFaTTU4LjE0LDI4Ljc0Yy0uNjYsMS4yLTEuODUsMS45NS0zLjEzLDEuOTUtMS40OCwwLTIuMjEtLjc1LTIuMjEtMi4yOSwwLTIuMSwxLjM2LTMuMDMsNC40Mi0zLjAzLjI1LDAsLjY2LDAsMSwuMDhsLS4wOSwzLjNoLjAxWiIvPg0KICA8cGF0aCBkPSJNNzkuOSwyMC4zM2wuNTMtMS43OGgtMy4zNmMwLTEuNTIuMTgtMy4yMS4yOC0zLjY3bC4wMy0uMTYtMi4zNi41MXYuMDljMCwuMTgtLjAzLjU3LS4wNiwxLjAyLS4wNS42OS0uMTIsMS41NC0uMTIsMi4yMWgtMS43NnYxLjc4aDEuNzZ2OC45NWMwLDEuMzguNDIsMi4yMSwxLjM1LDIuNjguNTMuMjcsMS4wOC4zOCwxLjguMzguOTMsMCwxLjY4LS4xOCwyLjM2LS41N2wuMDYtLjA0LS4zMi0xLjUtLjEyLjA2Yy0uMzguMTktLjc0LjI3LTEuMjQuMjctMS4yMiwwLTEuNTUtLjQtMS41NS0xLjgzdi04LjRoMi43NHMtLjAyLDAtLjAyLDBaIi8+DQogIDxwYXRoIGQ9Ik04OC4zMiwyNy41OGMtLjIzLjYyLS4zOSwxLjI3LS40OSwxLjY4LS4wNC4xNS0uMDguMjktLjExLjM5LS4wNi0uMTktLjE2LS41NC0uMjYtLjg5LS4xMS0uMzYtLjIxLS43OS0uMzMtMS4xOGwtMy4wOC05LjE0LTIuMzQuNSw0Ljc3LDEzLjNoMi4xOGw1LjEtMTMuMjcuMDUtLjE0aC0yLjQ0bC0zLjA3LDguNzVoLjAxWiIvPg0KICA8cGF0aCBkPSJNMTAwLjM1LDE4LjI3Yy0xLjY1LDAtMi45OC42MS00LjA1LDEuODktMS4xNSwxLjQ0LTEuNiwyLjg1LTEuNiw1LjA1LDAsNC40LDIuMjcsNy4xMiw1LjkyLDcuMTIsMS42MiwwLDMuMjItLjYsNC41LTEuNjhsLjA2LS4wNi0uOTQtMS40Ny0uMS4wOWMtLjkuODEtMS44OCwxLjE3LTMuMTYsMS4xNy0uOTgsMC0yLjMxLS4yNy0zLjE1LTEuNTItLjQyLS41OC0uNjItMS41Mi0uNjItMi44di0uMzVoOC4zMXYtLjM5YzAtMy4wOS0uMzQtNC4zNC0xLjUxLTUuNjItLjkxLS45MS0yLjIyLTEuNDItMy42OC0xLjQyLDAsMCwuMDIsMCwuMDIsMFpNMTAwLjA2LDIwLjI0Yy45OSwwLDEuODcuNDQsMi4zMiwxLjE1aDBjLjQ1LjYzLjYyLDEuNDUuNTUsMi43aC01LjhjLjEyLTIuNDksMS4xNi0zLjg1LDIuOTQtMy44NWgwWiIvPg0KICA8cGF0aCBkPSJNMTI4LjgyLDE4LjgzaC0yLjg3bC01LjAyLDUuNzZoMHYtOC42MWMwLTEuODUtLjI4LTIuOTgtLjM4LTMuMThsLS4wMy0uMDYtMi4yNC40MS4wNi4xM2MuMDguMTUuMzYsMS4wNC4zNiwyLjY0djE2LjI3aDIuMjR2LTcuNDNsNiw3LjM5LjAzLjA0aDMuMDVsLTYuNDctNy40OSw1LjI2LTUuODNoLS4wMVoiLz4NCiAgPHBhdGggZD0iTTEzNi4wNiwxOC4yN2MtMS42NSwwLTIuOTguNjEtNC4wNSwxLjg5LTEuMTUsMS40NC0xLjU5LDIuODUtMS41OSw1LjA1LDAsNC40LDIuMjcsNy4xMiw1LjkyLDcuMTIsMS42MiwwLDMuMjItLjYsNC41LTEuNjhsLjA2LS4wNi0uOTUtMS40Ny0uMS4wOWMtLjkuODEtMS44OCwxLjE3LTMuMTYsMS4xNy0uOTgsMC0yLjMxLS4yNy0zLjE1LTEuNTItLjQyLS41OC0uNjItMS41Mi0uNjItMi44di0uMzVoOC4zMXYtLjM5YzAtMy4wOS0uMzQtNC4zNC0xLjUxLTUuNjItLjkxLS45MS0yLjIyLTEuNDItMy42OC0xLjQyaC4wMlpNMTM1Ljg4LDIwLjI0Yy45OSwwLDEuODcuNDQsMi4zMiwxLjE1LjM2LjY0LjU0LDEuNDYuNTQsMi43aC01Ljc5Yy4xMi0yLjQ5LDEuMTYtMy44NSwyLjk0LTMuODVaIi8+DQogIDxwYXRoIGQ9Ik0xNDkuNDgsMzAuMjljLS4zOC4xOS0uNzQuMjctMS4yNC4yNy0xLjIyLDAtMS41NS0uNC0xLjU1LTEuODN2LTguNGgyLjc0bC41My0xLjc4aC0zLjM2YzAtMS41Mi4xOC0zLjIxLjI4LTMuNjdsLjAzLS4xNi0yLjM2LjUxdi4wOWMwLC4xOC0uMDMuNTctLjA2LDEuMDItLjA1LjY5LS4xMiwxLjU0LS4xMiwyLjIxaC0xLjc2djEuNzhoMS43NnY4Ljk1YzAsMS4zOC40MiwyLjIxLDEuMzUsMi42OC41My4yNywxLjA4LjM4LDEuOC4zOC45MywwLDEuNjgtLjE4LDIuMzYtLjU3bC4wNi0uMDQtLjMyLTEuNS0uMTIuMDZoLS4wMiwwWiIvPg0KICA8cGF0aCBkPSJNNjkuOTYsMTguM2MtMS40Ny4wNi0yLjkyLjg1LTMuODUsMi4wOC0uMDYtLjg0LS4zNi0xLjY3LS40Ni0xLjg3bC0uMDQtLjA4LTIuMjQuNjEuMDUuMTJjLjExLjIxLjQ1LDEuMDMuNDUsMi43MnYxMC4yNmgyLjI0di04LjMyYzAtMS4wNy4wOS0xLjQzLjcxLTIuMDUuNjItLjU0LDEuNTUtLjkxLDIuMzctLjk2LjQyLS4wMiwxLjE2LjA1LDEuNDQuMTZsLjEuMDMsMS4wMS0yLjUyLS4xMy0uMDJjLS4yNy0uMDUtMS4xNC0uMTgtMS42Ni0uMTZoLjAyWiIvPg0KICA8cGF0aCBkPSJNMTE0Ljk0LDE4LjNjLTEuNDcuMDYtMi45Mi44NS0zLjg1LDIuMDgtLjA2LS44NC0uMzYtMS42Ny0uNDYtMS44N2wtLjA0LS4wOC0yLjI0LjYxLjA1LjEyYy4xMS4yMS40NSwxLjAzLjQ1LDIuNzJ2MTAuMjZoMi4yNHYtOC4zMmMwLTEuMDcuMDktMS40My43MS0yLjA1LjYyLS41NCwxLjU1LS45MSwyLjM3LS45Ni40Mi0uMDIsMS4xNi4wNSwxLjQ0LjE2bC4xLjAzLDEuMDEtMi41Mi0uMTMtLjAyYy0uMjctLjA1LTEuMTQtLjE4LTEuNjYtLjE2aC4wMloiLz4NCiAgPGc+DQogICAgPHBhdGggY2xhc3M9InN0MiIgZD0iTTI1LjU0LDIuOTJIMi4yNkMxLjA5LDIuOTIuMTUsMy44Ni4xNSw1LjAzdjE0LjI3YzEuODItMS4zOSw0LjEyLTMuMzMsOC4yMy0yLjMyLDMuNTUuODgsNC4zMywzLjYxLDkuOTUsNi43MywzLjQ0LDEuOTEsNi42Ny40NCw5LjMyLTEuMVY1LjA0YzAtMS4xNy0uOTQtMi4xMS0yLjExLTIuMTEiLz4NCiAgICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjAuMTYsMzAuMWMtMS4xNi0uMTQtMi4wNi0uNTQtMi45NS0xLjEyLTEuOTctMS4yMS0zLjg2LTMuMjEtNy44Ny01LjI5LTMuMi0xLjU1LTYuMzMtLjM2LTkuMTgsMS4yN2gwdjE2LjAxYzAsMS4xNy45NCwyLjExLDIuMTEsMi4xMWgyMy4yOGMxLjE3LDAsMi4xMS0uOTQsMi4xMS0yLjExdi0xMy4wNWMtMi40OSwxLjQzLTQuODcsMi41OC03LjUxLDIuMTkiLz4NCiAgICA8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMTguMzMsMjMuNzNjLTUuNjItMy4xMS02LjQtNS44NS05Ljk1LTYuNzMtNC4xMy0xLjAyLTYuNDEuOTItOC4yMywyLjMydjUuNjRjMi44Ni0xLjYzLDYuMDMtMi44OSw5LjE4LTEuMjcsNC4wMiwyLjA5LDUuOTEsNC4wNyw3Ljg3LDUuMjkuOS41NiwxLjgxLjk0LDIuOTUsMS4xMiwyLjY0LjQsNS4wMi0uNzYsNy41MS0yLjE5di01LjI4Yy0yLjY1LDEuNTQtNS44OCwzLjAxLTkuMzIsMS4xIi8+DQogIDwvZz4NCjwvc3ZnPg==", label: "", pos: "b", w: 104, h: 32, constraint: "on" }
+        WEB["<b>kartverket.no/geodataarbeid/nrl</b><br/>informasjon og lenker"]
+        subgraph GEO["Geonorge"]
+            SOSI["<b>SOSI-produktspesifikasjon NRL</b><br/>register.geonorge.no<br/>sosi.geonorge.no"]
+            KAT["<b>kartkatalog.geonorge.no</b><br/>metadata om datasettet"]
+        end
+        subgraph NRLS["NRL-tjenestene"]
+            INN["<b>nrl.kartverket.no</b><br/>innrapportering<br/>webklient og API"]
+            UT["<b>nrl-distribusjon.kartverket.no</b><br/>søknad og utlevering"]
+        end
+    end
+
+    L1 -->|"pålegger å rapportere"| EIER
+    EIER -->|"logger inn"| DIG
+    BRUK -->|"logger inn"| DIG
+    DIG ~~~ KVL
+    L1 -->|"pålegger å føre registeret"| KVL
+    DIG ~~~ WEB
+    KVL ~~~ SOSI
+    KVL ~~~ KAT
+    DIG -->|"rapporterer"| INN
+    DIG -->|"henter data"| UT
+    SOSI -.->|"bestemmer format"| INN
+
+    classDef lt fill:#ffffff,stroke:#03477f,stroke-width:3px,color:#03477f;
+    classDef lov fill:#ffffff,stroke:#db142c,stroke-width:2px,color:#333333;
+    classDef akt fill:#ffffff,stroke:#555555,stroke-width:2px,color:#222222;
+    classDef dig fill:#ffffff,stroke:#1f2c3d,stroke-width:2px,color:#1f2c3d;
+    classDef kv fill:#156630,stroke:#0e4520,color:#ffffff;
+    classDef kvlys fill:#ffffff,stroke:#156630,stroke-width:2px,color:#156630;
+    classDef geo fill:#ffffff,stroke:#fe5000,stroke-width:2px,color:#404041;
+    class FOR lov;
+    classDef logo fill:#ffffff,stroke:#ffffff,color:#1f2c3d;
+    class LT,LOV,DIG,KVL logo;
+    class EIER,BRUK akt;
+    class INN,UT kv;
+    class WEB kvlys;
+    class SOSI,KAT geo;
+    style L1 fill:#f4f7fb,stroke:#03477f,stroke-dasharray:6 4
+    style L2 fill:#f7f7f7,stroke:#888888,stroke-dasharray:6 4
+    style L3 fill:#eef1f6,stroke:#1f2c3d,stroke-dasharray:6 4
+    style L4 fill:#eef6f0,stroke:#156630,stroke-width:3px
+    style NRLS fill:#dcefe2,stroke:#156630,stroke-dasharray:5 4
+    style GEO fill:#fff3ec,stroke:#fe5000,stroke-dasharray:5 4
+```
+
+> Logoene hentes direkte fra organisasjonenes nettsteder. Uten nettilgang vises bare tekst og farger.
+
+## 3. Lenkekart for NRL-temasiden
+
+Hver kolonne under **Lenkemål etter år** er et år, og hver pil er en lenke. Pilen starter der lenken står og ender i kolonnen for datoen til målet. **Løpende** er applikasjoner som alltid er i drift.
+
+- De blå titlene A–F er seksjonene på temasiden.
+- **×** på enden av en pil betyr brutt eller feil lenke.
+- Kolonnen **⚠ Funn** helt til høyre har én farge per funn. Funnene er nummerert i den rekkefølgen de dukker opp ovenfra. Samme funn kan dukke opp på flere linjer.
+- Piler som går **mot venstre**, viser at en ny side peker til et eldre dokument.
+
+```mermaid
+---
+config:
+  sequence:
+    noteAlign: left
+  themeVariables:
+    noteBkgColor: '#ffffff00'
+    noteBorderColor: '#8a97a8'
+---
+sequenceDiagram
+    autonumber
+    actor U as Bruker
+    box rgb(240,240,240) Inngang
+        participant KV as kartverket.no
+        participant NRL as NRL-temaside<br/>/geodataarbeid/nrl
+    end
+    box rgb(250,250,250) Lenkemål etter år
+        participant Y22 as 2022
+        participant Y23 as 2023
+        participant Y24 as 2024
+        participant Y25 as 2025
+        participant Y26 as 2026
+        participant YL as Løpende
+    end
+    box rgb(255,255,255) Funn
+        participant F as ⚠ Funn
+    end
+
+    U->>KV: åpner kartverket.no
+    KV->>NRL: Meny → Geodataarbeid → NRL (siden har ingen dato)
+    rect rgb(245,183,177)
+        Note over F: 🟥 F1 · pil 2
+    end
+    KV-xY26: egen inngang: API og data → Samferdselsdata (08.07.26) – omtaler fortsatt WMS
+    rect rgb(250,210,160)
+        Note over F: 🟧 F2 · pil 3
+    end
+    rect rgba(80,80,80,0.05)
+        rect rgb(214,226,240)
+            Note over NRL,YL: A · Rapportering og tilgang
+        end
+        NRL->>YL: «Rapporter inn ditt anlegg» → nrl.kartverket.no
+        NRL->>Y26: «Søk om tilgang til data» → nrl-distribusjon (http://)
+        rect rgb(250,235,150)
+            Note over F: 🟨 F3 · pil 5
+        end
+    end
+    rect rgba(80,80,80,0.05)
+        rect rgb(214,226,240)
+            Note over NRL,YL: B · Veiledning NRL
+        end
+        NRL->>Y22: Produktspesifikasjon v1.0.1 · register.geonorge.no (31.05.22)
+        rect rgb(180,225,180)
+            Note over F: 🟩 F4 · pil 6
+        end
+        NRL->>Y23: Registreringsinstruks · sosi.geonorge.no (01.06.23)
+    end
+    rect rgba(80,80,80,0.05)
+        rect rgb(214,226,240)
+            Note over NRL,YL: C · Nyheter om NRL
+        end
+        NRL->>Y26: 📰 BKK leverer data (06.03.26)
+        NRL->>Y26: 📰 Tilgang må godkjennes fra 1. juli (29.04.26)
+        NRL->>Y26: 📰 Løypestreng-land (10.09.26)
+        opt bak knappen «Vis mer»
+            NRL->>Y24: 📰 Ein samfunnskritisk jobb (07.10.24)
+            rect rgb(245,183,177)
+                Note over F: 🟥 F1 · pil 11
+            end
+            NRL->>Y24: 📰 Sånn kan anleggseiere bruke NRL-API (18.10.24)
+            Y24->>Y24: nyheten lenker til sluttrapport initiell oppdatering (26.06.24)
+            Y24->>Y25: nyheten lenker til rapport maskinell oppdatering (19.03.25)
+        end
+    end
+    rect rgba(80,80,80,0.05)
+        rect rgb(214,226,240)
+            Note over NRL,YL: D · Ofte stilte spørsmål (10)
+        end
+        Note over NRL,Y24: svaret «Hva er endringene …» nevner bare 2023 og 2024
+        rect rgb(170,205,240)
+            Note over F: 🟦 F5 · notatet over
+        end
+        NRL->>Y22: Produktspesifikasjon v1.0.1 (samme lenke som i B)
+        rect rgb(180,225,180)
+            Note over F: 🟩 F4 · pil 15
+        end
+        NRL--xY23: Konsolidert forskrift (pdf) · Luftfartstilsynet – 404
+        rect rgb(210,185,235)
+            Note over F: 🟪 F6 · pil 16
+        end
+        NRL->>Y24: Brukerveiledning NRL-API BM/NN (05.09.24)
+        rect rgb(210,180,150)
+            Note over F: 🟫 F7 · pil 17
+        end
+        Y24--xY24: veilederen lenker til nrl_altinntilgang.pdf – gir HTML
+        rect rgb(210,180,150)
+            Note over F: 🟫 F7 · pil 18
+        end
+        Y24-->>YL: veilederen lenker til /token, Swagger og nrl-test
+        NRL->>Y26: Altinn-veileder rapportering BM/NN (12.06.26)
+        NRL->>Y26: Lovdata FOR-2014-07-15-980 (sist endret 01.07.26)
+        NRL->>Y26: «Søk om tilgang» → nrl-distribusjon (https://)
+        rect rgb(250,235,150)
+            Note over F: 🟨 F3 · pil 22
+        end
+        NRL->>YL: «webklienten for rapportering» → nrl.kartverket.no
+    end
+    rect rgba(80,80,80,0.05)
+        rect rgb(214,226,240)
+            Note over NRL,YL: E · Regelverk
+        end
+        NRL->>Y26: «Forskrift om endring …» → Lovdata
+        NRL->>Y26: Luftfartstilsynets veiledning BSL E 2-1 (30.09.26)
+        NRL->>Y26: Samleside for NRL-dokumenter · nrl-lenkeside (24.07.26)
+        Note over Y22,Y26: lenkesiden fra 2026 peker bakover i tid
+        Y26->>Y22: Produktspesifikasjon 1.0.1 · sosi.geonorge.no (10.05.22)
+        rect rgb(180,225,180)
+            Note over F: 🟩 F4 · pil 27
+        end
+        Y26->>Y23: Registreringsinstruks (01.06.23)
+        Y26->>Y24: Brukerveiledning NRL-API (05.09.24)
+        rect rgb(210,180,150)
+            Note over F: 🟫 F7 · pil 29
+        end
+        Y26->>Y26: Altinn-veiledere rapportering og nedlasting (12.06.26), Lovdata, Luftfartstilsynet
+    end
+    Note over KV,NRL: F · Kontakt: 32 11 80 00 · kundesenter@kartverket.no
+```
+
+### 3.1 Funn i lenkekartet
+
+Prioritet 1 bør rettes først: disse gir feil inntrykk av hvilke regler og tilganger som gjelder nå.
+
+| Funn | Hva er galt | Hvor i diagrammet | Alvorlighet | Prioritet |
+|---|---|---|---|---|
+| 🟥 F1 | Temasiden har ingen dato for siste oppdatering. To nyheter fra 2024 ligger skjult bak «Vis mer». | pil 2, 11 | ⚪ Lav | 3 |
+| 🟧 F2 | Samferdselsdata-siden (08.07.2026) sier fortsatt at NRL-dataene er gratis via WMS. WMS ble stengt 01.07.2026, så siden gir feil inntrykk av tilgangen. | pil 3 | 🔴 Høy | 1 |
+| 🟨 F3 | Knappen «Søk om tilgang» bruker http:// (blir videresendt med 308). FAQ-lenken til samme side bruker https://. | pil 5, 22 | ⚪ Lav | 3 |
+| 🟩 F4 | Samme produktspesifikasjon (v1.0.1) lenkes fra to steder med ulik publiseringsdato: register.geonorge.no viser 31.05.2022, sosi.geonorge.no viser 10.05.2022. Begge er eldre enn forskriftsendringen i 2023. | pil 6, 15, 27 | 🟠 Middels | 2 |
+| 🟦 F5 | FAQ-svaret om endringer nevner bare 2023 og 2024, ikke FOR-2025-2504 eller FOR-2026-1255. | notat i blokk D | 🔴 Høy | 1 |
+| 🟪 F6 | «Konsolidert forskrift (pdf)» hos Luftfartstilsynet gir 404. | pil 16 | 🟠 Middels | 2 |
+| 🟫 F7 | API-veilederen er fra 05.09.2024 og sier den «kommer til å endres i løpet av 2024». Den lenker til nrl_altinntilgang.pdf, som nå gir en HTML-side. | pil 17, 18, 29 | 🟠 Middels | 2 |
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11.12.0/dist/mermaid.min.js"></script>
+<script>
+{
+  const src = document.getElementById('src').textContent;
+  const doc = document.getElementById('doc');
+  doc.innerHTML = marked.parse(src);
+  const slug = t => t.trim().toLowerCase().replace(/[^\p{L}\p{N}\s-]/gu, '').replace(/\s/g, '-');
+  doc.querySelectorAll('h1,h2,h3').forEach(h => { h.id = slug(h.textContent); });
+  doc.querySelectorAll('pre > code.language-mermaid').forEach(c => {
+    const d = document.createElement('div');
+    d.className = 'mermaid';
+    d.textContent = c.textContent;
+    c.parentElement.replaceWith(d);
+  });
+  mermaid.initialize({ startOnLoad: false, securityLevel: 'loose', theme: 'default' });
+  mermaid.run({ querySelector: '.mermaid' }).then(() => {
+    // Mermaid sentrerer subgraf-titler; flytt dem til øvre venstre hjørne av rammen
+    doc.querySelectorAll('.mermaid g.cluster').forEach(g => {
+      const r = g.querySelector(':scope > rect');
+      const l = g.querySelector(':scope > .cluster-label');
+      if (!r || !l) return;
+      const m = /translate\(\s*([-\d.]+)[ ,]+([-\d.]+)/.exec(l.getAttribute('transform') || '');
+      const y = m ? +m[2] : +r.getAttribute('y') + 4;
+      l.setAttribute('transform', `translate(${+r.getAttribute('x') + 10}, ${y})`);
+    });
+    if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+  });
+}
+</script>
+</body>
+</html>
